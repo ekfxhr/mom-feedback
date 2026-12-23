@@ -1,0 +1,35 @@
+name: "의견 / Comment"
+description: "제안·질문·보탤 자료 / Suggestions, questions, sources"
+title: "[의견] "
+body:
+  - type: dropdown
+    id: book
+    attributes:
+      label: "책 / Book"
+      options:
+        - 과학수사 시약 핸드북 / Reagent
+        - 현장감식 핸드북 / Crime Scene
+        - 디지털포렌식 수사 핸드북 / Digital Forensics
+        - 범죄분석·프로파일링 핸드북 / Behavioral Analysis
+        - 교통사고 조사·재구성 핸드북 / Collision
+        - 시리즈 전체 / Whole series
+    validations:
+      required: true
+  - type: dropdown
+    id: lang
+    attributes:
+      label: "언어판 / Edition"
+      options: ["한국어", "English", "Español"]
+  - type: input
+    id: where
+    attributes:
+      label: "장·위치 또는 주소 / Chapter, section or URL"
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: "내용 / Details"
+      description: "실제 사건의 개인정보는 쓰지 마세요. / No personal data from real cases."
+    validations:
+      required: true
